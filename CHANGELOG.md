@@ -7,6 +7,7 @@ All notable changes to `gitnextver` are documented here.
 ## [1.0.4] — 2026-10-19
 
 ### Controlled release operations
+
 - Add the pure `gitnextver.versioning.next_version` API, configurable initial
   tag, and patch/minor/major increments with strict stable-tag selection.
 - Add `--dry-run`, `--pull=False`, `--commit=False` and `--push=False` while
@@ -20,6 +21,7 @@ All notable changes to `gitnextver` are documented here.
   excluding local agent state and private work logs.
 
 ### Added
+
 - `tests/test_gitnextver.py` — 17 pytest tests covering version calculation,
   tag lookup, index-version reading, and end-to-end `main()` integration tests
   using throwaway git repositories in `tmp_path`.
@@ -36,6 +38,7 @@ All notable changes to `gitnextver` are documented here.
   index header to determine the format version before GitPython touches it.
 
 ### Changed
+
 - `ensure_gitpython_compatibility()` now gates the index downgrade on the
   actual index format version read from the binary header rather than
   attempting to access `repo.index.entries` and catching an `AssertionError`.
@@ -53,17 +56,19 @@ All notable changes to `gitnextver` are documented here.
 ## [1.0.1] — 2026-04-08
 
 ### Fixed
+
 - Stash/restore logic wraps pull to prevent losing local work on conflict.
 - Index-lock cleanup in `stash_uncommitted_changes` when git index is corrupt.
 
 ## [1.0.0] — 2025-xx-xx
 
 ### Added
+
 - Initial release: patch-only version bumping with stash/pull/push workflow.
 - GitPython index version compatibility handling.
 - Rich-formatted console output and loguru-based logging.
 
-[Unreleased]: https://github.com/twardoch/gitnextver/compare/v1.0.4...HEAD
-[1.0.4]: https://github.com/twardoch/gitnextver/releases/tag/v1.0.4
-[1.0.1]: https://github.com/twardoch/gitnextver/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/twardoch/gitnextver/releases/tag/v1.0.0
+[1.0.1]: https://github.com/twardoch/gitnextver/compare/v1.0.0...v1.0.1
+[1.0.4]: https://github.com/twardoch/gitnextver/releases/tag/v1.0.4
+[unreleased]: https://github.com/twardoch/gitnextver/compare/v1.0.4...HEAD

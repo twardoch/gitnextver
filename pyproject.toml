@@ -9,29 +9,22 @@ description = "Automatically bump semantic version tags in Git repositories"
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.10"
-authors = [
-    { name = "Adam Twardoch", email = "adam+github@twardoch.com" },
-]
+authors = [{ name = "Adam Twardoch", email = "adam+github@twardoch.com" }]
 keywords = ["git", "version", "semver", "tag", "bump"]
 classifiers = [
-    "Development Status :: 4 - Beta",
-    "Environment :: Console",
-    "Intended Audience :: Developers",
-    "License :: OSI Approved :: Apache Software License",
-    "Operating System :: OS Independent",
-    "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
-    "Programming Language :: Python :: 3.11",
-    "Programming Language :: Python :: 3.12",
-    "Programming Language :: Python :: 3.13",
-    "Topic :: Software Development :: Version Control :: Git",
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: Apache Software License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Version Control :: Git",
 ]
-dependencies = [
-    "fire",
-    "GitPython",
-    "loguru",
-    "rich",
-]
+dependencies = ["fire", "GitPython", "loguru", "rich"]
 
 [project.scripts]
 gitnextver = "gitnextver.cli:app"
@@ -51,7 +44,15 @@ version-file = "src/gitnextver/__version__.py"
 packages = ["src/gitnextver"]
 
 [tool.hatch.build.targets.sdist]
-only-include = ["src/gitnextver", "tests", "pyproject.toml", "uv.lock", "README.md", "LICENSE", "CHANGELOG.md"]
+only-include = [
+  "src/gitnextver",
+  "tests",
+  "pyproject.toml",
+  "uv.lock",
+  "README.md",
+  "LICENSE",
+  "CHANGELOG.md",
+]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
@@ -69,7 +70,4 @@ warn_return_any = true
 warn_unused_configs = true
 
 [dependency-groups]
-dev = [
-    "pytest>=9.1.1",
-    "ruff>=0.17.1",
-]
+dev = ["pytest>=9.1.1", "ruff>=0.17.1"]

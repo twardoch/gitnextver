@@ -69,14 +69,14 @@ assert next_version(["v2.1.9"], bump="minor") == "v2.2.0"
 ### Default workflow
 
 1. Validates that the working directory is a git repository.
-2. Checks the git index format and rewrites to version 2 if GitPython requires
+1. Checks the git index format and rewrites to version 2 if GitPython requires
    it (see [Troubleshooting](#troubleshooting)).
-3. Stashes uncommitted/untracked changes so the pull step can proceed.
-4. Pulls from the configured remote (skipped when no remote exists).
-5. Re-applies the stash.
-6. Finds the highest `vMAJOR.MINOR.PATCH` tag, increments `PATCH` by one.
+1. Stashes uncommitted/untracked changes so the pull step can proceed.
+1. Pulls from the configured remote (skipped when no remote exists).
+1. Re-applies the stash.
+1. Finds the highest `vMAJOR.MINOR.PATCH` tag, increments `PATCH` by one.
    Defaults to `v1.0.0` when no version tags exist.
-7. Stages all changes, commits with the version string as the commit message,
+1. Stages all changes, commits with the version string as the commit message,
    creates the tag, and pushes.
 
 ## What it does NOT do

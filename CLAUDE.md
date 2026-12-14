@@ -9,12 +9,12 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ### Workflow
 
 1. Validate git repo
-2. Ensure GitPython index compatibility (downgrade v3→v2 if needed)
-3. Stash uncommitted changes (including untracked)
-4. Pull from remote with conflict detection
-5. Re-apply stash
-6. Find latest `vX.Y.Z` tag, increment patch → next version
-7. Stage all, commit, tag, push
+1. Ensure GitPython index compatibility (downgrade v3→v2 if needed)
+1. Stash uncommitted changes (including untracked)
+1. Pull from remote with conflict detection
+1. Re-apply stash
+1. Find latest `vX.Y.Z` tag, increment patch → next version
+1. Stage all, commit, tag, push
 
 ## Tech Stack
 

@@ -7,14 +7,14 @@ nav_order: 2
 
 Conventions for contributors to `gitnextver`.
 
----
+______________________________________________________________________
 
 ## Python version
 
-Minimum supported: **Python 3.10**.  New syntax or stdlib features introduced
+Minimum supported: **Python 3.10**. New syntax or stdlib features introduced
 after 3.10 require a compatibility shim or a version guard.
 
----
+______________________________________________________________________
 
 ## Code style
 
@@ -25,10 +25,10 @@ uvx ruff format .        # auto-format
 uvx ruff check --fix .   # lint + auto-fix
 ```
 
-The ruff configuration lives in `pyproject.toml` under `[tool.ruff]`.  Rules
+The ruff configuration lives in `pyproject.toml` under `[tool.ruff]`. Rules
 enabled: `E`, `F`, `W`, `I` (pycodestyle errors/warnings + pyflakes + isort).
 
----
+______________________________________________________________________
 
 ## Type hints
 
@@ -38,7 +38,7 @@ enabled: `E`, `F`, `W`, `I` (pycodestyle errors/warnings + pyflakes + isort).
   not support `X | None` syntax in all positions).
 - Private helpers (names prefixed with `_`) should still be annotated.
 
----
+______________________________________________________________________
 
 ## Logging
 
@@ -50,7 +50,7 @@ enabled: `E`, `F`, `W`, `I` (pycodestyle errors/warnings + pyflakes + isort).
 - Never call `print()` inside library functions; reserve it for the single
   `print(next_version)` line in `main()` that callers capture.
 
----
+______________________________________________________________________
 
 ## Error handling
 
@@ -61,7 +61,7 @@ enabled: `E`, `F`, `W`, `I` (pycodestyle errors/warnings + pyflakes + isort).
 - Do not swallow exceptions silently; either re-raise or convert to a
   descriptive `logger.error` + exit.
 
----
+______________________________________________________________________
 
 ## Testing
 
